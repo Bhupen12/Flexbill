@@ -1,5 +1,4 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button/button.svelte';
 	import * as Card from '$lib/components/ui/card';
 	import { globalCart } from '$lib/stores/cart.svelte';
 </script>
@@ -62,10 +61,6 @@
 				<span class="text-muted-foreground">Total</span>
 				<span class="font-bold text-lg">₹{globalCart.totalPrice}</span>
 			</div>
-
-			<Button class="w-full font-semibold shadow-sm" disabled={globalCart.items.length === 0}>
-				Proceed to Book
-			</Button>
 		</Card.Footer>
 	</Card.Root>
 </div>

@@ -1,12 +1,18 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button/button.svelte';
-	import Badge from '$lib/components/ui/badge/badge.svelte';
-	import * as Sheet from '$lib/components/ui/sheet';
-	import { ShoppingCart } from '@lucide/svelte';
-	import ProductCatalog from '$lib/components/custom/billing/ProductCatalog.svelte';
+	import { goto } from '$app/navigation';
 	import CartSummary from '$lib/components/custom/billing/CartSummary.svelte';
+	import ProductCatalog from '$lib/components/custom/billing/ProductCatalog.svelte';
+	import Badge from '$lib/components/ui/badge/badge.svelte';
+	import Button from '$lib/components/ui/button/button.svelte';
+	import * as Sheet from '$lib/components/ui/sheet';
+	import { globalCart } from '$lib/stores/cart.svelte';
+	import { ShoppingCart } from '@lucide/svelte';
 
 	let isCartOpen = false;
+
+	function confirmBill() {
+		goto('/org/billing/confirm');
+	}
 </script>
 
 <div class="flex h-full w-full flex-col gap-2 p-2 pb-20 md:pb-3 overflow-hidden">
@@ -17,6 +23,15 @@
 
 		<div class="hidden md:flex flex-col gap-2 h-full overflow-hidden">
 			<CartSummary />
+			<Button
+				class="w-full font-semibold shadow-sm"
+				disabled={globalCart.items.length === 0}
+				onclick={() => {
+					confirmBill();
+				}}
+			>
+				Proceed to Book
+			</Button>
 		</div>
 	</div>
 </div>
