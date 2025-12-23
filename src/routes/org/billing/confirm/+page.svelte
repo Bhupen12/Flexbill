@@ -21,14 +21,7 @@
 	<div class="grid flex-1 grid-cols-1 gap-2 overflow-hidden md:grid-cols-4 min-h-0">
 		
 		<div class="hidden md:flex flex-col h-full overflow-hidden col-span-1">
-			<Card class="flex h-full flex-col shadow-sm border-muted-foreground/20">
-				<CardHeader class="bg-muted/50 p-3 py-2 shrink-0">
-					<CardTitle class="text-sm font-semibold">Cart Summary</CardTitle>
-				</CardHeader>
-				<CardContent class="flex-1 overflow-y-auto p-0">
-					<CartSummary />
-				</CardContent>
-			</Card>
+			<CartSummary />
 		</div>
 
 		<div class="flex flex-col gap-2 overflow-hidden md:col-span-3 h-full min-h-0">
