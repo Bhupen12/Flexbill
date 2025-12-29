@@ -90,7 +90,10 @@
 						<Skeleton class="h-10 w-10 shrink-0 rounded-md bg-slate-100" />
 						<div class="flex-1 space-y-1">
 							<Skeleton class="h-3 w-3/4" />
-							<Skeleton class="h-2 w-1/2" />
+							<Skeleton class="h-3 w-3/4" />
+							<Skeleton class="h-3 w-3/4" />
+							<Skeleton class="h-3 w-3/4" />
+							<Skeleton class="h-3 w-3/4" />
 						</div>
 					</div>
 				{/each}
@@ -135,7 +138,7 @@
 							<Button
 								size="sm"
 								variant="secondary"
-								class="h-7 px-3 text-xs font-medium hover:bg-slate-200"
+								class="h-7 px-3 text-xs font-medium hover:bg-slate-200 cursor-pointer"
 								onclick={() => {
 									addToCart(product);
 								}}
